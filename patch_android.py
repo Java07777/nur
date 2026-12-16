@@ -29,4 +29,4 @@ public class MainActivity extends BridgeActivity {
 
 import shutil
 os.makedirs('android/app/src/main/res/raw',exist_ok=True)
-shutil.copy('azon/azan.m4a','android/app/src/main/res/raw/azan.m4a')
+shutil.copy('azan.m4a','android/app/src/main/res/raw/azan.m4a')
